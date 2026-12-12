@@ -1,0 +1,151 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-12 19:03:57,738 [    INFO] Validating 118 files
+2026-12-12 19:04:06,547 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-12 19:04:06,995 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-12 19:04:07,198 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-12 19:04:07,417 [    INFO] [1/118] sub-BH245/sub-BH245_ses-20211104_obj-7960l3.nwb: 4 issues
+2026-12-12 19:04:07,601 [    INFO] [2/118] sub-BH245/sub-BH245_ses-20211103_obj-1epads6.nwb: 4 issues
+2026-12-12 19:04:07,761 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-12 19:04:07,873 [    INFO] [3/118] sub-BH245/sub-BH245_ses-20211103_obj-9xn76d.nwb: 3 issues
+2026-12-12 19:04:08,011 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-12 19:04:08,181 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-12 19:04:08,287 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-12 19:04:08,414 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-12 19:04:08,437 [    INFO] [4/118] sub-BH245/sub-BH245_ses-20211104_obj-aa165m.nwb: 3 issues
+2026-12-12 19:04:08,596 [    INFO] [5/118] sub-BH297/sub-BH297_ses-20211201_obj-un59s9.nwb: 3 issues
+2026-12-12 19:04:08,740 [    INFO] [6/118] sub-BH297/sub-BH297_ses-20211103_obj-tff3i1.nwb: 3 issues
+2026-12-12 19:04:08,832 [    INFO] [7/118] sub-BH297/sub-BH297_ses-20211103_obj-1iqkns0.nwb: 3 issues
+2026-12-12 19:04:08,988 [    INFO] [8/118] sub-BH297/sub-BH297_ses-20211201_obj-q9fscf.nwb: 3 issues
+2026-12-12 19:04:09,051 [    INFO] [9/118] sub-BH279/sub-BH279_ses-20211103.nwb: 3 issues
+2026-12-12 19:04:09,289 [    INFO] [10/118] sub-BH279/sub-BH279_ses-20211128.nwb: 3 issues
+2026-12-12 19:04:09,842 [    INFO] [11/118] sub-BH265/sub-BH265_ses-20211103.nwb: 3 issues
+2026-12-12 19:04:10,333 [    INFO] [12/118] sub-BH265/sub-BH265_ses-20211117.nwb: 3 issues
+2026-12-12 19:04:10,612 [    INFO] [13/118] sub-BH256/sub-BH256_ses-20211103_obj-18gtju1.nwb: 3 issues
+2026-12-12 19:04:10,645 [    INFO] [14/118] sub-BH256/sub-BH256_ses-20211103_obj-1vwfnfi.nwb: 3 issues
+2026-12-12 19:04:10,832 [    INFO] [15/118] sub-BH256/sub-BH256_ses-20211115_obj-57za9h.nwb: 3 issues
+2026-12-12 19:04:11,106 [    INFO] [16/118] sub-BH256/sub-BH256_ses-20211115_obj-ytkajt.nwb: 3 issues
+2026-12-12 19:04:11,125 [    INFO] [17/118] sub-BH252/sub-BH252_ses-20211111_obj-1s22i1h.nwb: 3 issues
+2026-12-12 19:04:11,307 [    INFO] [18/118] sub-BH252/sub-BH252_ses-20211103_obj-jf6sa7.nwb: 3 issues
+2026-12-12 19:04:11,687 [    INFO] [19/118] sub-BH252/sub-BH252_ses-20211103_obj-1nyjp0o.nwb: 3 issues
+2026-12-12 19:04:12,102 [    INFO] [20/118] sub-BH252/sub-BH252_ses-20211111_obj-15cux55.nwb: 3 issues
+2026-12-12 19:04:12,372 [    INFO] [21/118] sub-BH254/sub-BH254_ses-20211103_obj-1yf9134.nwb: 3 issues
+2026-12-12 19:04:12,486 [    INFO] [22/118] sub-BH254/sub-BH254_ses-20211113_obj-y1b5hu.nwb: 4 issues
+2026-12-12 19:04:12,593 [    INFO] [23/118] sub-BH254/sub-BH254_ses-20211103_obj-1pclmf0.nwb: 4 issues
+2026-12-12 19:04:12,950 [    INFO] [24/118] sub-BH254/sub-BH254_ses-20211113_obj-15kmn5k.nwb: 3 issues
+2026-12-12 19:04:13,249 [    INFO] [25/118] sub-BH266/sub-BH266_ses-20211103_obj-16u7lei.nwb: 3 issues
+2026-12-12 19:04:13,332 [    INFO] [26/118] sub-BH266/sub-BH266_ses-20211103_obj-q5pmf2.nwb: 3 issues
+2026-12-12 19:04:13,654 [    INFO] [27/118] sub-BH266/sub-BH266_ses-20211118_obj-s7211i.nwb: 3 issues
+2026-12-12 19:04:14,043 [    INFO] [28/118] sub-BH266/sub-BH266_ses-20211118_obj-rll9dh.nwb: 3 issues
+2026-12-12 19:04:14,288 [    INFO] [29/118] sub-BH255/sub-BH255_ses-20211103_obj-7rijzx.nwb: 3 issues
+2026-12-12 19:04:14,425 [    INFO] [30/118] sub-BH255/sub-BH255_ses-20211114_obj-pd5jdk.nwb: 3 issues
+2026-12-12 19:04:14,679 [    INFO] [31/118] sub-BH255/sub-BH255_ses-20211103_obj-r5hr8p.nwb: 3 issues
+2026-12-12 19:04:14,781 [    INFO] [32/118] sub-BH255/sub-BH255_ses-20211114_obj-1juuyrn.nwb: 3 issues
+2026-12-12 19:04:15,193 [    INFO] [33/118] sub-BH275/sub-BH275_ses-20211126_obj-18z3gyz.nwb: 4 issues
+2026-12-12 19:04:15,388 [    INFO] [34/118] sub-BH275/sub-BH275_ses-20211126_obj-110ake8.nwb: 3 issues
+2026-12-12 19:04:15,537 [    INFO] [35/118] sub-BH275/sub-BH275_ses-20211103_obj-w9oxl5.nwb: 3 issues
+2026-12-12 19:04:15,846 [    INFO] [36/118] sub-BH275/sub-BH275_ses-20211103_obj-1bwgali.nwb: 4 issues
+2026-12-12 19:04:16,444 [    INFO] [37/118] sub-BH248/sub-BH248_ses-20211107_obj-1hklyrh.nwb: 3 issues
+2026-12-12 19:04:16,458 [    INFO] [38/118] sub-BH248/sub-BH248_ses-20211107_obj-13j2ha0.nwb: 4 issues
+2026-12-12 19:04:16,743 [    INFO] [39/118] sub-BH248/sub-BH248_ses-20211103_obj-xdta1j.nwb: 4 issues
+2026-12-12 19:04:16,774 [    INFO] [40/118] sub-BH248/sub-BH248_ses-20211103_obj-1koag1a.nwb: 3 issues
+2026-12-12 19:04:17,113 [    INFO] [41/118] sub-BH267/sub-BH267_ses-20211119_obj-1muikb2.nwb: 4 issues
+2026-12-12 19:04:17,438 [    INFO] [42/118] sub-BH267/sub-BH267_ses-20211103_obj-4umqo9.nwb: 4 issues
+2026-12-12 19:04:17,538 [    INFO] [43/118] sub-BH267/sub-BH267_ses-20211119_obj-1aktol.nwb: 4 issues
+2026-12-12 19:04:17,764 [    INFO] [44/118] sub-BH267/sub-BH267_ses-20211103_obj-d7sy44.nwb: 4 issues
+2026-12-12 19:04:18,469 [    INFO] [45/118] sub-BH271/sub-BH271_ses-20211123_obj-1mhh6o3.nwb: 4 issues
+2026-12-12 19:04:18,746 [    INFO] [46/118] sub-BH271/sub-BH271_ses-20211103_obj-1q2jblx.nwb: 4 issues
+2026-12-12 19:04:18,774 [    INFO] [47/118] sub-BH271/sub-BH271_ses-20211103_obj-1q3iiqd.nwb: 4 issues
+2026-12-12 19:04:18,844 [    INFO] [48/118] sub-BH271/sub-BH271_ses-20211123_obj-1ndsono.nwb: 4 issues
+2026-12-12 19:04:19,103 [    INFO] [49/118] sub-BH301/sub-BH301_ses-20211103_obj-w7auul.nwb: 4 issues
+2026-12-12 19:04:19,362 [    INFO] [50/118] sub-BH301/sub-BH301_ses-20211202_obj-1fd244v.nwb: 3 issues
+2026-12-12 19:04:19,533 [    INFO] [51/118] sub-BH301/sub-BH301_ses-20211202_obj-1uo44fx.nwb: 4 issues
+2026-12-12 19:04:19,871 [    INFO] [52/118] sub-BH301/sub-BH301_ses-20211103_obj-1i3mh4n.nwb: 3 issues
+2026-12-12 19:04:20,377 [    INFO] [53/118] sub-BH253/sub-BH253_ses-20211103_obj-sh4cyv.nwb: 3 issues
+2026-12-12 19:04:20,706 [    INFO] [54/118] sub-BH253/sub-BH253_ses-20211112_obj-1u6m7hs.nwb: 3 issues
+2026-12-12 19:04:20,776 [    INFO] [55/118] sub-BH253/sub-BH253_ses-20211103_obj-12ld59y.nwb: 3 issues
+2026-12-12 19:04:20,888 [    INFO] [56/118] sub-BH253/sub-BH253_ses-20211112_obj-189wk6x.nwb: 3 issues
+2026-12-12 19:04:20,912 [    INFO] [57/118] sub-BH274/sub-BH274_ses-20211103.nwb: 3 issues
+2026-12-12 19:04:21,173 [    INFO] [58/118] sub-BH274/sub-BH274_ses-20211125_obj-2odigd.nwb: 3 issues
+2026-12-12 19:04:21,488 [    INFO] [59/118] sub-BH274/sub-BH274_ses-20211125_obj-1tn1cgg.nwb: 3 issues
+2026-12-12 19:04:21,725 [    INFO] [60/118] sub-BH269/sub-BH269_ses-20211121_obj-17a5r9o.nwb: 3 issues
+2026-12-12 19:04:22,338 [    INFO] [61/118] sub-BH269/sub-BH269_ses-20211103_obj-10j6son.nwb: 3 issues
+2026-12-12 19:04:22,535 [    INFO] [62/118] sub-BH269/sub-BH269_ses-20211121_obj-9d6j5m.nwb: 3 issues
+2026-12-12 19:04:22,539 [    INFO] [63/118] sub-BH269/sub-BH269_ses-20211103_obj-acdzrg.nwb: 3 issues
+2026-12-12 19:04:23,130 [    INFO] [64/118] sub-BH270/sub-BH270_ses-20211122_obj-1cxzxu0.nwb: 4 issues
+2026-12-12 19:04:23,184 [    INFO] [65/118] sub-BH270/sub-BH270_ses-20211122_obj-jmdge9.nwb: 4 issues
+2026-12-12 19:04:23,299 [    INFO] [66/118] sub-BH270/sub-BH270_ses-20211103_obj-15hqwc6.nwb: 4 issues
+2026-12-12 19:04:23,495 [    INFO] [67/118] sub-BH270/sub-BH270_ses-20211103_obj-xx3hj.nwb: 4 issues
+2026-12-12 19:04:23,595 [    INFO] [68/118] sub-BH246/sub-BH246_ses-20211105_obj-118vu8x.nwb: 4 issues
+2026-12-12 19:04:24,521 [    INFO] [69/118] sub-BH246/sub-BH246_ses-20211103_obj-4u4gpn.nwb: 4 issues
+2026-12-12 19:04:24,535 [    INFO] [70/118] sub-BH246/sub-BH246_ses-20211105_obj-1125ny5.nwb: 3 issues
+2026-12-12 19:04:24,681 [    INFO] [71/118] sub-BH246/sub-BH246_ses-20211103_obj-3g55tj.nwb: 3 issues
+2026-12-12 19:04:24,952 [    INFO] [72/118] sub-BH281/sub-BH281_ses-20211130_obj-1yj2ahm.nwb: 3 issues
+2026-12-12 19:04:25,153 [    INFO] [73/118] sub-BH281/sub-BH281_ses-20211130_obj-br86zc.nwb: 3 issues
+2026-12-12 19:04:25,179 [    INFO] [74/118] sub-BH281/sub-BH281_ses-20211021.nwb: 3 issues
+2026-12-12 19:04:25,501 [    INFO] [75/118] sub-BH281/sub-BH281_ses-20211103.nwb: 3 issues
+2026-12-12 19:04:25,553 [    INFO] [76/118] sub-BH277/sub-BH277_ses-20211103_obj-1xmumvq.nwb: 4 issues
+2026-12-12 19:04:26,436 [    INFO] [77/118] sub-BH277/sub-BH277_ses-20211103_obj-1f8hw19.nwb: 4 issues
+2026-12-12 19:04:26,526 [    INFO] [78/118] sub-BH277/sub-BH277_ses-20211127_obj-14eagwu.nwb: 4 issues
+2026-12-12 19:04:26,710 [    INFO] [79/118] sub-BH277/sub-BH277_ses-20211127_obj-1ujld7c.nwb: 4 issues
+2026-12-12 19:04:26,951 [    INFO] [80/118] sub-BH272/sub-BH272_ses-20211124_obj-j524am.nwb: 4 issues
+2026-12-12 19:04:27,091 [    INFO] [81/118] sub-BH272/sub-BH272_ses-20211103_obj-nedic4.nwb: 4 issues
+2026-12-12 19:04:27,360 [    INFO] [82/118] sub-BH272/sub-BH272_ses-20211103_obj-1vgxo3i.nwb: 4 issues
+2026-12-12 19:04:27,466 [    INFO] [83/118] sub-BH272/sub-BH272_ses-20211124_obj-1ew6cj0.nwb: 4 issues
+2026-12-12 19:04:27,668 [    INFO] [84/118] sub-BH268/sub-BH268_ses-20211120_obj-f1l61p.nwb: 3 issues
+2026-12-12 19:04:28,524 [    INFO] [85/118] sub-BH268/sub-BH268_ses-20211103_obj-1h44oed.nwb: 4 issues
+2026-12-12 19:04:28,599 [    INFO] [86/118] sub-BH268/sub-BH268_ses-20211120_obj-1yl58y1.nwb: 4 issues
+2026-12-12 19:04:28,635 [    INFO] [87/118] sub-BH268/sub-BH268_ses-20211103_obj-1qn1yor.nwb: 3 issues
+2026-12-12 19:04:28,993 [    INFO] [88/118] sub-BH249/sub-BH249_ses-20211103_obj-b5y5m6.nwb: 3 issues
+2026-12-12 19:04:29,039 [    INFO] [89/118] sub-BH249/sub-BH249_ses-20211108_obj-gvug5l.nwb: 3 issues
+2026-12-12 19:04:29,234 [    INFO] [90/118] sub-BH249/sub-BH249_ses-20211103_obj-101glrx.nwb: 3 issues
+2026-12-12 19:04:29,413 [    INFO] [91/118] sub-BH249/sub-BH249_ses-20211108_obj-1gyvr1i.nwb: 3 issues
+2026-12-12 19:04:29,832 [    INFO] [92/118] sub-BH249/sub-BH249_ses-20211108_obj-1sbgoas.nwb: 3 issues
+2026-12-12 19:04:30,467 [    INFO] [93/118] sub-BH249/sub-BH249_ses-20211103_obj-1a3enbi.nwb: 3 issues
+2026-12-12 19:04:30,622 [    INFO] [94/118] sub-BH243/sub-BH243.nwb: 4 issues
+2026-12-12 19:04:30,810 [    INFO] [95/118] sub-BH243/sub-BH243_ses-20211103_obj-hmtn3m.nwb: 3 issues
+2026-12-12 19:04:30,832 [    INFO] [96/118] sub-BH243/sub-BH243_ses-20211103_obj-1dppqzr.nwb: 4 issues
+2026-12-12 19:04:30,937 [    INFO] [97/118] sub-BH243/sub-BH243_ses-20211103_obj-1okdjl.nwb: 3 issues
+2026-12-12 19:04:31,105 [    INFO] [98/118] sub-BH243/sub-BH243_ses-20211103_obj-zp74wq.nwb: 4 issues
+2026-12-12 19:04:31,445 [    INFO] [99/118] sub-BH251/sub-BH251_ses-20211103_obj-rdeya.nwb: 4 issues
+2026-12-12 19:04:31,872 [    INFO] [100/118] sub-BH251/sub-BH251_ses-20211110_obj-t53ap5.nwb: 4 issues
+2026-12-12 19:04:32,520 [    INFO] [101/118] sub-BH251/sub-BH251_ses-20211110_obj-1ylbnyz.nwb: 3 issues
+2026-12-12 19:04:32,662 [    INFO] [102/118] sub-BH251/sub-BH251_ses-20211103_obj-ejk4qb.nwb: 3 issues
+2026-12-12 19:04:32,788 [    INFO] [103/118] sub-BH247/sub-BH247_ses-20211103_obj-1cwhslw.nwb: 3 issues
+2026-12-12 19:04:32,953 [    INFO] [104/118] sub-BH247/sub-BH247_ses-20211106_obj-oggyox.nwb: 3 issues
+2026-12-12 19:04:33,299 [    INFO] [105/118] sub-BH247/sub-BH247_ses-20211106_obj-pwk7u2.nwb: 3 issues
+2026-12-12 19:04:33,340 [    INFO] [106/118] sub-BH247/sub-BH247_ses-20211103_obj-17c0hsb.nwb: 3 issues
+2026-12-12 19:04:33,737 [    INFO] [107/118] sub-BH264/sub-BH264_ses-20211116_obj-168kykx.nwb: 3 issues
+2026-12-12 19:04:34,316 [    INFO] [108/118] sub-BH264/sub-BH264_ses-20211103_obj-1pdm8kt.nwb: 3 issues
+2026-12-12 19:04:34,755 [    INFO] [109/118] sub-BH264/sub-BH264_ses-20211116_obj-qs1yaa.nwb: 3 issues
+2026-12-12 19:04:35,048 [    INFO] [110/118] sub-BH264/sub-BH264_ses-20211103_obj-lbfu06.nwb: 3 issues
+2026-12-12 19:04:35,190 [    INFO] [111/118] sub-BH250/sub-BH250_ses-20211103_obj-1effznk.nwb: 3 issues
+2026-12-12 19:04:35,259 [    INFO] [112/118] sub-BH250/sub-BH250_ses-20211103_obj-q4v2gq.nwb: 3 issues
+2026-12-12 19:04:35,268 [    INFO] [113/118] sub-BH250/sub-BH250_ses-20211109_obj-1kx99p5.nwb: 3 issues
+2026-12-12 19:04:35,410 [    INFO] [114/118] sub-BH250/sub-BH250_ses-20211109_obj-1pgs3t2.nwb: 3 issues
+2026-12-12 19:04:35,638 [    INFO] [115/118] sub-BH250/sub-BH250_ses-20211109_obj-3wllbl.nwb: 3 issues
+2026-12-12 19:04:36,026 [    INFO] [116/118] sub-BH250/sub-BH250_ses-20211103_obj-1w64gxv.nwb: 3 issues
+2026-12-12 19:04:36,415 [    INFO] [117/118] sub-BH280/sub-BH280_ses-20211103.nwb: 3 issues
+2026-12-12 19:04:36,542 [    INFO] [118/118] sub-BH280/sub-BH280_ses-20211129.nwb: 3 issues
+2026-12-12 19:04:37,759 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 511
+By severity:
+  ERROR: 275
+  WARNING: 118
+  INFO: 118
+By validator:
+  nwbinspector: 393
+  dandi: 118
+By standard:
+  N/A: 393
+  DANDI-LAYOUT: 118
+2026-12-12 19:04:37,759 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.12-19.03.55Z-3921.log
+2026-12-12 19:04:38,586 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.12-19.04.38Z-30803.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
